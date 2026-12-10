@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.log
+settings.json
+settings.v1.backup.json
+.venv/
