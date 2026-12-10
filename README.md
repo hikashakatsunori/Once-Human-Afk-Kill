@@ -2,7 +2,7 @@
 
 A small Windows tool that keeps Once Human from marking you idle by repeating a short
 keyboard or mouse action that you choose. It sends the same input you would send yourself.
-It does not modify the game, read game memory, or interfere with other applications.
+It does not modify the game, read game memory, or send input to other applications.
 
 ## What it does
 
@@ -25,7 +25,7 @@ It does not modify the game, read game memory, or interfere with other applicati
   It is not a cheat; it only mirrors input that you configure. Use it only where the game
   and its rules allow automation.
 
-## How it does not work
+## What it cannot do
 
 - **Silent mode can be ignored by Once Human.** If the game still marks you idle, the only
   reliable delivery method is Focus flash, or keeping the game focused. There is no
