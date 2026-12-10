@@ -1,4 +1,4 @@
-﻿"""Entry point for Once Human AFK Keeper."""
+"""Entry point for Once Human AFK Keeper."""
 
 import os
 import sys

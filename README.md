@@ -1,4 +1,4 @@
-﻿# Once Human AFK Keeper
+# Once Human AFK Keeper
 
 A small Windows tool that keeps Once Human from marking you idle by repeating a short
 keyboard or mouse action that you choose. It sends the same input you would send yourself.

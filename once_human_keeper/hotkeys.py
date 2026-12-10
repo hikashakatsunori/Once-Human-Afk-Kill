@@ -1,4 +1,4 @@
-﻿"""Global stop/show hotkeys with registered and polling fallbacks."""
+"""Global stop/show hotkeys with registered and polling fallbacks."""
 
 import ctypes
 import ctypes.wintypes as wt

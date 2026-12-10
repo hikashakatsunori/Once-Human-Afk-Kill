@@ -1,4 +1,4 @@
-﻿"""Windows API layer for Once Human AFK Keeper.
+"""Windows API layer for Once Human AFK Keeper.
 
 This module owns all ctypes/Win32 interaction: input injection, targeted window
 messages, window discovery, identity checks, focus management, elevation helpers

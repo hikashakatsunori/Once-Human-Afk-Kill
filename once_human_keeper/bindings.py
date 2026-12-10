@@ -1,4 +1,4 @@
-﻿"""Bindings, settings migration and key-name helpers for Once Human AFK Keeper."""
+"""Bindings, settings migration and key-name helpers for Once Human AFK Keeper."""
 
 import json
 import os

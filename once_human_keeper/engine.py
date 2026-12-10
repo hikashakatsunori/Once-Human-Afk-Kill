@@ -1,4 +1,4 @@
-﻿"""Delivery engine for Once Human AFK Keeper.
+"""Delivery engine for Once Human AFK Keeper.
 
 The engine knows nothing about Tk. It selects enabled bindings, schedules them,
 and delivers through the win32 layer. A shared panic event stops it even when the
